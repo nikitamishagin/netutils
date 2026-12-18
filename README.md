@@ -30,6 +30,8 @@ The Docker image includes the following packages:
 - **nmap**: Network exploration tool and security/port scanner.
 - **openssl**: Toolkit for Transport Layer Security (TLS) and Secure Sockets Layer (SSL) protocols.
 - **tcpdump**: Command-line packet analyzer.
+- **tcptraceroute**: Traceroute implementation using TCP SYN packets, useful for tracing paths through firewalls that block
+  ICMP/UDP.
 - **traceroute**: Print the route packets take to a network host.
 - **wget**: Command-line utility for retrieving files from the web.
 - **yq**: YAML processor with jq-like syntax, useful for parsing and modifying Kubernetes manifests and other YAML

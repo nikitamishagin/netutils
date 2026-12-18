@@ -14,6 +14,7 @@ RUN apk add --no-cache \
     nmap \
     openssl \
     tcpdump \
+    tcptraceroute \
     traceroute \
     wget \
     yq
